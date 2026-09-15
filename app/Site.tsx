@@ -79,17 +79,12 @@ function WhatsAppLink({ children, message, className = "button button-primary" }
 export default function Site() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const [faqOpen, setFaqOpen] = useState<number | null>(0);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 30);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => entry.isIntersecting && entry.target.classList.add("is-visible"));
-    }, { threshold: 0.12 });
-    document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
-    return () => { window.removeEventListener("scroll", onScroll); observer.disconnect(); };
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
   const closeMenu = () => setMenuOpen(false);
@@ -186,7 +181,7 @@ export default function Site() {
 
         <section className="section faq" id="faq">
           <div className="section-heading reveal"><span className="kicker">Dúvidas frequentes</span><h2>ANTES DE COMEÇAR.</h2></div>
-          <div className="faq-list">{faqs.map(([question, answer], index) => <article className={`faq-item reveal ${faqOpen === index ? "open" : ""}`} key={question}><button type="button" aria-expanded={faqOpen === index} onClick={() => setFaqOpen(faqOpen === index ? null : index)}><span>{String(index + 1).padStart(2, "0")}</span>{question}<ChevronDown /></button><div><p>{answer}</p></div></article>)}</div>
+          <div className="faq-list">{faqs.map(([question, answer], index) => <details className="faq-item reveal" key={question}><summary><span>{String(index + 1).padStart(2, "0")}</span>{question}<ChevronDown /></summary><div className="faq-answer"><p>{answer}</p></div></details>)}</div>
         </section>
 
         <section className="final-cta">
