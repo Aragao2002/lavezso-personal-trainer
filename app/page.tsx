@@ -16,7 +16,7 @@ const schema = {
     postalCode: "14170-120",
     addressCountry: "BR",
   },
-  priceRange: "R$ 80–R$ 210",
+  priceRange: "R$ 100–R$ 250",
 };
 
 export default function Home() {

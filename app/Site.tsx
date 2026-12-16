@@ -14,8 +14,8 @@ const CONFIG = {
 
 const messages = {
   default: "Olá! Vi seu site e gostaria de saber mais sobre a consultoria e agendar minha avaliação física.",
-  monthly: "Olá! Vi seu site e tenho interesse no Plano Mensal da consultoria online de R$ 80. Gostaria de saber como começar.",
-  quarterly: "Olá! Vi seu site e tenho interesse no Plano Trimestral da consultoria online de R$ 210. Gostaria de agendar minha avaliação.",
+  monthly: "Olá! Vi seu site e tenho interesse no Plano Mensal da consultoria online de R$ 100. Gostaria de saber como começar.",
+  quarterly: "Olá! Vi seu site e tenho interesse no Plano Trimestral da consultoria online de R$ 250. Gostaria de agendar minha avaliação.",
   assessment: "Olá! Vi seu site e gostaria de agendar minha avaliação física na Vicale Fit.",
   inPerson: "Olá! Vi seu site e gostaria de saber mais sobre o acompanhamento presencial e os horários disponíveis.",
 };
@@ -68,7 +68,7 @@ const faqs = [
   ["Como recebo meu treino?", "Seu treino fica disponível no aplicativo MFit Personal, com exercícios, vídeos, séries, repetições e intervalos."],
   ["O treino é personalizado?", "Sim. O planejamento considera seus objetivos, rotina, experiência e as informações coletadas durante a avaliação."],
   ["Posso treinar em outra academia?", "Na consultoria online, o planejamento pode ser executado de acordo com a estrutura disponível e as orientações definidas."],
-  ["Quanto custa?", "O plano mensal custa R$ 80 e o plano trimestral R$ 210."],
+  ["Quanto custa?", "O plano mensal custa R$ 100 e o plano trimestral R$ 250."],
   ["Como começo?", "Entre em contato pelo WhatsApp para conversar e agendar sua avaliação física."],
 ];
 
@@ -158,8 +158,8 @@ export default function Site() {
         <section className="section plans" id="planos">
           <div className="section-heading reveal"><span className="kicker">Comece sua evolução</span><h2>ESCOLHA COMO <em>VOCÊ QUER COMEÇAR.</em></h2></div>
           <div className="plans-grid">
-            <article className="price-card reveal"><span className="plan-label">Plano mensal</span><div className="price"><small>R$</small><strong>80</strong><span>/ mês</span></div><PlanBenefits /><WhatsAppLink message={messages.monthly}>Começar agora <ArrowRight size={18} /></WhatsAppLink></article>
-            <article className="price-card featured reveal"><span className="best-badge">Melhor custo-benefício</span><span className="plan-label">Plano trimestral</span><div className="price"><small>R$</small><strong>210</strong></div><p className="equivalent">Equivalente a <strong>R$ 70/mês</strong></p><div className="saving"><span>Mensal por 3 meses <s>R$ 240</s></span><strong>VOCÊ ECONOMIZA R$ 30</strong></div><PlanBenefits /><WhatsAppLink message={messages.quarterly}>Quero o trimestral <ArrowRight size={18} /></WhatsAppLink></article>
+            <article className="price-card reveal"><span className="plan-label">Plano mensal</span><div className="price"><small>R$</small><strong>100</strong><span>/ mês</span></div><PlanBenefits /><WhatsAppLink message={messages.monthly}>Começar agora <ArrowRight size={18} /></WhatsAppLink></article>
+            <article className="price-card featured reveal"><span className="best-badge">Melhor custo-benefício</span><span className="plan-label">Plano trimestral</span><div className="price"><small>R$</small><strong>250</strong></div><p className="equivalent">Equivalente a <strong>R$ 83,33/mês</strong></p><div className="saving"><span>Mensal por 3 meses <s>R$ 300</s></span><strong>VOCÊ ECONOMIZA R$ 50</strong></div><PlanBenefits /><WhatsAppLink message={messages.quarterly}>Quero o trimestral <ArrowRight size={18} /></WhatsAppLink></article>
           </div>
         </section>
 
